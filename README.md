@@ -33,7 +33,7 @@ Combining a **Three-Valued Deterministic Eligibility Engine (`PASS`, `FAIL`, `UN
 
 ```mermaid
 flowchart TD
-    User(["Citizen / Admin (Browser)"]) -->|SPA UI (16 Languages)| Frontend["Frontend (frontend/index.html, app.js)"]
+    User(["Citizen / Admin - Browser"]) -->|"SPA UI (16 Languages)"| Frontend["Frontend (frontend/index.html, app.js)"]
 
     subgraph API_Layer ["API Layer (mock-server.js)"]
         SearchAPI["/api/schemes & /api/search"]
